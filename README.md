@@ -1,10 +1,18 @@
 ## ESP32 Wi-Fi Robotic Arm Controller
 
-<p align="center">
-  <strong>A Wireless 4-DOF Robotic Arm Control System using ESP32</strong>
-</p><p align="center">
-  <img src="https://github.com/Sasidu-Tech/ESP32-WiFi-Robotic-Arm/blob/main/Images/Robot%20Arm/Robot%20Arm%20(5).jpeg" width="500" alt="ESP32 Wooden Robotic Arm">
-</p>Overview
+<table>
+  <tr>
+    <td align="center">
+      <img src="https://github.com/Sasidu-Tech/ESP32-WiFi-Robotic-Arm/blob/main/Images/Robot%20Arm/Robot%20Arm%20(5).jpeg" width="400">
+    </td>
+    <td align="center">
+      <img src="https://github.com/Sasidu-Tech/ESP32-WiFi-Robotic-Arm/blob/main/Images/Web%20Control%20interface/web%20controler%20interface%20(1).jpeg" width="400">
+    </td>
+  </tr>
+</table>
+
+
+Overview
 
 This project focuses on developing a Wi-Fi-controlled wooden robotic arm using an ESP32 microcontroller and four SG90 servo motors.
 
