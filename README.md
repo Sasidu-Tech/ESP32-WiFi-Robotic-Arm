@@ -3,7 +3,7 @@
 <p align="center">
   <strong>A Wireless 4-DOF Robotic Arm Control System using ESP32</strong>
 </p><p align="center">
-  <img src="Images/robotic-arm.jpg" width="500" alt="ESP32 Wooden Robotic Arm">
+  <img src="https://github.com/Sasidu-Tech/ESP32-WiFi-Robotic-Arm/blob/main/Images/Robot%20Arm/Robot%20Arm%20(5).jpeg" width="500" alt="ESP32 Wooden Robotic Arm">
 </p>Overview
 
 This project focuses on developing a Wi-Fi-controlled wooden robotic arm using an ESP32 microcontroller and four SG90 servo motors.
@@ -96,19 +96,7 @@ The servo motors use an external regulated 5V power supply.
 
 Ensure the supply can handle the combined servo current.
 
-Project Images
 
-Robotic Arm
-
-"Robotic Arm" (Images/robotic-arm.jpg)
-
-Mobile Dashboard
-
-"Mobile Dashboard" (Images/dashboard.jpg)
-
-Wiring Diagram
-
-"Wiring Diagram" (Images/wiring-diagram.jpg)
 
 Future Improvements
 
